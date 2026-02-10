@@ -1,0 +1,68 @@
+.categories_section {
+  width: 100%;
+  background-color: #e4f2ff;
+  padding: 100px 0;
+}
+
+.container {
+  max-width: 1720px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.main_title {
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.2;
+  margin-bottom: 43px;
+  color: #000000;
+}
+
+.grid_container {
+  display: grid;
+
+  grid-template-columns: repeat(5, 270px);
+
+  row-gap: 27px;
+  column-gap: 92px;
+}
+
+.card {
+  width: 270px;
+  height: 198px;
+  background: #ffffff;
+
+  padding: 60px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 5px 5px 7px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 5px 5px 7px rgba(0, 0, 0, 0.4);
+}
+
+.icon {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+.card_title {
+  font-family: "Raleway", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  color: #000000;
+  margin: 0;
+}
+
+.more_card {
+  background-color: #e1f0ff;
+  border: 1px solid #274059;
+}

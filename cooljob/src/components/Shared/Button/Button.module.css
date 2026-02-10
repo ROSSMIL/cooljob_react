@@ -1,0 +1,22 @@
+.btn {
+  font-family: "Raleway", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 12px 15px;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.secondary {
+  background-color: #ffffff;
+  color: #112d4e;
+}
+
+.btn:focus {
+  outline: none;
+}
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.7);
+}

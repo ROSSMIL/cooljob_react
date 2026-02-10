@@ -1,0 +1,44 @@
+.partners_bar {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 40px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.container {
+  max-width: 1720px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.title {
+  font-family: "Raleway", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #000000;
+  opacity: 0.5;
+}
+
+.logos {
+  display: flex;
+  gap: 60px;
+  align-items: center;
+}
+
+.logo_img {
+  max-height: 35px;
+  width: auto;
+  filter: grayscale(100%);
+  opacity: 0.5;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.logo_img:hover {
+  filter: grayscale(100%);
+  opacity: 0.9;
+  transform: translateY(-3px);
+  transition: all 0.3s ease;
+}
